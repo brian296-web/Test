@@ -3,253 +3,159 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Social Media Team | Gil Brian Villena</title>
-<meta name="description" content="A done-for-you AI social media team for your brand: research, competitor analysis, scripts, platform-ready posts and short videos, fact-checked and approved by you before anything goes out.">
-<meta property="og:title" content="Your own AI social media team, run by a human">
-<meta property="og:description" content="Research, scripts, posts and short videos for every platform. Fact-checked, on brand, and nothing goes out without your yes.">
+<title>Hire Brian Villena | Social Media Manager</title>
+<meta name="description" content="Freelance social media manager who works with a team of AI specialists: research, posts for every platform and short videos, checked by a person before anything goes out.">
+<meta property="og:title" content="Hire a social media manager who brings a whole team">
+<meta property="og:description" content="Research, posts for every platform and short videos, checked by a person before anything goes out.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="office-hero-poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
 <style>
   :root {
-    --paper: #f6f3ee;
-    --surface: #ffffff;
-    --sunk: #ece7df;
-    --ink: #1d1b18;
-    --ink-2: #57524a;
-    --ink-3: #8a847a;
-    --line: #ddd6cb;
-    --accent: #1f5f4a;
-    --accent-ink: #ffffff;
-    --accent-soft: #e3ede8;
-    --gold: #b7862b;
-    --dark: #14201b;
-    --dark-2: #182822;
-    --dark-line: #2a3d35;
-    --on-dark: #eef2ef;
-    --on-dark-2: #a9b8b1;
-    --on-dark-3: #7f948a;
-    --mint: #8fd1b4;
-    --radius: 10px;
-    --wrap: 1120px;
-    --serif: "Fraunces", Georgia, serif;
-    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --paper: #151412;
-      --surface: #1d1b19;
-      --sunk: #26231f;
-      --ink: #f0ebe3;
-      --ink-2: #b8b1a6;
-      --ink-3: #847d73;
-      --line: #2f2c28;
-      --accent: #7cc3a6;
-      --accent-ink: #0f1f19;
-      --accent-soft: #1c2b25;
-      --gold: #e0b45c;
-      --dark: #0f1915;
-      --dark-2: #142019;
-    }
+    /* Grounds and ink: warm neutrals, one green accent */
+    --g-main: #f7f4ee;
+    --g-alt: #efeae1;
+    --ink: #1f1b16;
+    --ink-2: #51483e;
+    --ink-3: #6f665a;
+    --line: rgba(31, 27, 22, 0.13);
+    --accent: #1f6b4f;
+    --accent-hover: #185a42;
+    --night: #14131a;
+    --night-line: rgba(238, 236, 245, 0.12);
+    --on-night-2: #a6a3b3;
+    --working: #d39a32;
+
+    /* Rhythm */
+    --nav: 72px;
+    --gut: 80px;
+    --padt: 120px;
+    --padb: 72px;
+    --col-gap: 24px;
+    --r-lg: 20px;
+    --r-md: 12px;
+    --r-btn: 8px;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+    --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --serif: "Instrument Serif", Georgia, serif;
   }
 
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; scroll-padding-top: var(--nav); }
+  body { margin: 0; background: var(--g-main); color: var(--ink); font: 400 16px/26px var(--sans); font-kerning: normal; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
-  img, video { max-width: 100%; display: block; }
-  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
-  h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }
-  h2 { font-size: clamp(28px, 4vw, 42px); }
-  h3 { font-size: 20px; }
-  p { margin: 0; }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  video { display: block; max-width: 100%; }
+  p { margin: 0; text-wrap: pretty; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 10 4 4; }
+  /* Type scale (1440 / 390): h1 72/38, h2 48/30, lead and list 20/18, body 16, small 14, label 13 */
+  h1, h2 { margin: 0; font-family: var(--serif); font-weight: 400; text-wrap: balance; }
+  h2 { font-size: 48px; line-height: 1.08; letter-spacing: -0.02em; }
+  .muted { color: var(--ink-3); }
+  ::selection { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
-  .eyebrow { color: var(--accent); font-weight: 500; font-size: 15px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
-  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  /* One wrap, one 12-column grid, one split line (column 7) for the whole page */
+  .wrap { width: min(100% - 2 * var(--gut), 1280px); margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); }
+  .left { grid-column: 1 / span 6; }
+  .right { grid-column: 7 / span 6; }
 
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font: 500 15px/1 var(--sans); text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background .15s, border-color .15s; }
-  .btn-primary { background: var(--accent); color: var(--accent-ink); }
-  .btn-primary:hover { background: color-mix(in srgb, var(--accent) 85%, var(--ink)); }
-  .btn-ghost { border-color: var(--line); color: var(--ink); }
-  .btn-ghost:hover { border-color: var(--ink-3); }
-  .btn-light { background: var(--on-dark); color: var(--dark); }
-  .btn-light:hover { background: #ffffff; }
-  .btn-outline-light { border-color: var(--dark-line); color: var(--on-dark); }
-  .btn-outline-light:hover { border-color: var(--on-dark-3); }
+  /* Buttons: one filled style, one arrow link */
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: var(--r-btn); background: var(--accent); color: #fff; font: 500 15px/1 var(--sans); text-decoration: none; transition: background-color 160ms var(--ease), transform 120ms var(--ease); }
+  .btn:hover { background: var(--accent-hover); }
+  .btn:active { transform: scale(0.98); }
+  .btn-sm { height: 40px; padding: 0 18px; }
+  @media (pointer: coarse) { .btn-sm { height: 44px; } }
+  .arrow { display: inline-flex; align-items: center; gap: 8px; height: 48px; font: 500 15px/1 var(--sans); color: var(--ink); text-decoration: none; }
+  .arrow::after { content: "→"; transition: transform 160ms var(--ease); }
+  .arrow:hover::after { transform: translateX(3px); }
 
-  /* Header */
-  header.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--dark) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--dark-line); color: var(--on-dark); }
-  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 16px; }
-  .brand { font-family: var(--serif); font-size: 19px; font-weight: 600; text-decoration: none; display: flex; align-items: center; gap: 10px; }
-  .brand i { width: 10px; height: 10px; background: var(--mint); border-radius: 2px; }
-  nav.links { display: flex; gap: 26px; font-size: 15px; }
-  nav.links a { text-decoration: none; color: var(--on-dark-2); }
-  nav.links a:hover { color: var(--on-dark); }
+  /* Nav: fixed, opaque, hairline */
+  header.top { position: fixed; inset: 0 0 auto; z-index: 10; height: var(--nav); background: var(--g-main); border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; align-items: center; gap: 32px; height: 100%; }
+  .brand { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 500; text-decoration: none; }
+  .brand i { width: 10px; height: 10px; border-radius: 3px; background: var(--accent); }
+  nav.links { display: flex; gap: 32px; margin-left: auto; font-size: 15px; font-weight: 500; }
+  nav.links a { color: var(--ink-2); text-decoration: none; transition: color 160ms var(--ease); }
+  nav.links a:hover { color: var(--ink); }
+
+  /* Sections are one screen each, content top-aligned */
+  section { height: 100svh; min-height: fit-content; padding: var(--padt) 0 var(--padb); }
+  .alt { background: var(--g-alt); }
 
   /* Hero */
-  .hero { background: var(--dark); color: var(--on-dark); padding: 80px 0 0; }
-  .hero-text { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: end; margin-bottom: 48px; }
-  .hero .eyebrow { color: var(--mint); }
-  .hero h1 { font-size: clamp(38px, 5.6vw, 66px); }
-  .hero h1 em { font-style: italic; color: var(--mint); }
-  .hero .lede { font-size: 19px; color: var(--on-dark-2); margin-bottom: 28px; }
-  .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .office { margin: 0; }
-  .office-stage { position: relative; border-radius: 14px 14px 0 0; overflow: hidden; background: #0b0a16; border: 1px solid var(--dark-line); border-bottom: 0; aspect-ratio: 400 / 270; }
-  .office-stage canvas.px { display: block; width: 100%; height: auto; image-rendering: pixelated; image-rendering: crisp-edges; }
-  .office-stage canvas.px-ui { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
-  .office figcaption { position: absolute; right: 14px; bottom: 14px; background: rgba(12,10,28,.85); color: var(--on-dark-2); font-size: 13px; padding: 7px 12px; border-radius: 999px; display: flex; align-items: center; gap: 8px; pointer-events: none; }
-  .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); animation: live 2s ease-in-out infinite; }
-  @keyframes live { 50% { opacity: .35; } }
-  @media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
+  .hero { height: 100svh; padding: var(--nav) 0 0; display: flex; align-items: center; }
+  .hero > .wrap { align-items: center; }
+  .hero h1 { font-size: clamp(38px, calc((100vw - 184px) / 17.6), 72px); line-height: 1.02; letter-spacing: -0.035em; }
+  .hero h1 .muted { display: block; }
+  .hero .lede { margin-top: 24px; font-size: 20px; line-height: 30px; color: var(--ink-2); max-width: 30rem; }
+  .hero .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 28px; margin-top: 40px; }
+  .enter { animation: enter 520ms var(--ease) both; }
+  .enter.d2 { animation-delay: 80ms; }
+  @keyframes enter { from { opacity: 0; transform: translateY(10px); } }
 
-  /* Facts strip */
-  .facts { background: var(--surface); border-bottom: 1px solid var(--line); }
-  .facts .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
-  .facts div div { padding: 24px 0; }
-  .facts .wrap > div + div { border-left: 1px solid var(--line); padding-left: 24px; }
-  .facts strong { display: block; font-family: var(--serif); font-size: 30px; font-weight: 500; }
-  .facts span { color: var(--ink-2); font-size: 15px; }
+  .window { margin: 0; background: var(--night); border: 1px solid var(--night-line); border-radius: var(--r-lg); padding: 4px; }
+  .window-bar { display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; color: var(--on-night-2); font-size: 13px; line-height: 16px; }
+  .window-bar .lights { display: flex; gap: 6px; }
+  .window-bar .lights i { width: 10px; height: 10px; border-radius: 50%; background: var(--night-line); }
+  .window-bar .title { flex: 1; }
+  .status { display: inline-flex; align-items: center; gap: 8px; color: var(--working); white-space: nowrap; }
+  .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; animation: live 2s ease-in-out infinite; }
+  @keyframes live { 50% { opacity: 0.35; } }
+  .window video { width: 100%; aspect-ratio: 1280 / 842; object-fit: cover; border-radius: calc(var(--r-lg) - 4px); background: #080712; }
 
-  section { padding: 96px 0; }
-  .sec-head { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; margin-bottom: 48px; align-items: end; }
-  .sec-head p { color: var(--ink-2); }
+  /* What I do: text left, tour video right */
+  .duties { list-style: none; margin: 48px 0 0; padding: 0; border-top: 1px solid var(--line); }
+  .duties li { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 20px; line-height: 28px; }
+  .duties span { font-size: 14px; color: var(--ink-3); white-space: nowrap; }
+  .phone { margin: 0; justify-self: end; width: 340px; }
+  .phone-frame { background: var(--night); border-radius: 40px; padding: 10px; }
+  .phone video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 30px; background: #000; }
+  .phone figcaption { margin-top: 12px; text-align: center; font-size: 13px; color: var(--ink-3); }
 
-  /* Problem */
-  .pains { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .pain { border-top: 2px solid var(--ink); padding-top: 18px; }
-  .pain h3 { font-size: 19px; margin-bottom: 8px; }
-  .pain p { color: var(--ink-2); font-size: 16px; }
+  /* Closing and footer are one section */
+  .closing { display: flex; flex-direction: column; padding-bottom: 40px; }
+  .closing .lead { margin-top: 24px; font-size: 20px; line-height: 30px; color: var(--ink-2); max-width: 30rem; }
+  .closing .btn { margin-top: 40px; }
+  .facts { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .facts li { padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 20px; line-height: 30px; color: var(--ink-2); }
+  .facts b { color: var(--ink); font-weight: 500; }
+  .signoff { margin-top: auto; padding-top: 64px; font: 400 clamp(40px, 13.3vw, 198px)/0.9 var(--serif); letter-spacing: -0.035em; color: var(--ink); white-space: nowrap; }
+  .legal { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--ink-3); }
 
-  /* Flow */
-  #how { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .flow { display: grid; grid-template-columns: repeat(6, 1fr); }
-  .node { padding-right: 14px; }
-  .node .pin { display: flex; align-items: center; margin-bottom: 16px; }
-  .node .pin i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--accent); background: var(--surface); flex: none; }
-  .node .pin::after { content: ""; height: 1px; background: var(--line); flex: 1; }
-  .node:last-child .pin::after { display: none; }
-  .node .n { font-size: 13px; color: var(--ink-3); }
-  .node h3 { font-size: 18px; margin: 4px 0 8px; }
-  .node p { font-size: 14px; color: var(--ink-2); line-height: 1.5; }
-  .node.gate .pin i { background: var(--gold); border-color: var(--gold); }
-  .node.gate h3 { color: var(--gold); }
-  .you { margin-top: 40px; padding: 20px 24px; border-radius: var(--radius); background: var(--accent-soft); display: flex; gap: 16px; align-items: flex-start; }
-  .you svg { flex: none; width: 22px; height: 22px; color: var(--accent); margin-top: 2px; }
-  .you p { color: var(--ink-2); }
-  .you b { color: var(--ink); font-weight: 600; }
-
-  /* Deliverables */
-  .gets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .get { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 10px; }
-  .get .ico { width: 36px; height: 36px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; }
-  .get .ico svg { width: 19px; height: 19px; }
-  .get h3 { font-size: 19px; }
-  .get p { color: var(--ink-2); font-size: 16px; }
-
-  /* Sample */
-  #sample { background: var(--dark); color: var(--on-dark); }
-  #sample .eyebrow { color: var(--mint); }
-  #sample .sec-head p { color: var(--on-dark-2); }
-  .sample { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: start; }
-  .phone { border-radius: 22px; overflow: hidden; border: 1px solid var(--dark-line); background: #000; aspect-ratio: 9 / 16; }
-  .phone video { width: 100%; height: 100%; object-fit: cover; }
-  .phone-cap { font-size: 13px; color: var(--on-dark-3); margin-top: 12px; text-align: center; }
-  .pkg h3 { font-size: 18px; margin-bottom: 14px; }
-  .hooks { list-style: none; margin: 0 0 36px; padding: 0; display: grid; gap: 8px; }
-  .hooks li { background: var(--dark-2); border: 1px solid var(--dark-line); border-radius: 8px; padding: 12px 16px; display: grid; grid-template-columns: 120px 1fr; gap: 12px; font-size: 15px; }
-  .hooks li span { color: var(--on-dark-3); }
-  .hooks li.pick { border-color: var(--mint); }
-  .hooks li.pick span { color: var(--mint); }
-  .catch { border-left: 3px solid #e9c46a; padding: 4px 0 4px 20px; }
-  .catch h3 { color: #e9c46a; }
-  .catch ul { margin: 0; padding-left: 18px; color: var(--on-dark-2); font-size: 15px; display: grid; gap: 6px; }
-  .pkg .also { margin-top: 32px; color: var(--on-dark-2); font-size: 15px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-  .chip { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: var(--dark-2); border: 1px solid var(--dark-line); color: var(--on-dark-2); }
-
-  /* Why */
-  .why { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 56px; }
-  .why div { padding: 24px 0; border-top: 1px solid var(--line); }
-  .why h3 { font-size: 19px; margin-bottom: 6px; }
-  .why p { color: var(--ink-2); font-size: 16px; }
-
-  /* Plans */
-  #plans { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 30px; display: flex; flex-direction: column; gap: 14px; background: var(--paper); }
-  .plan .tag { font-size: 14px; color: var(--ink-3); }
-  .plan h3 { font-size: 24px; }
-  .plan .price { font-family: var(--serif); font-size: 20px; color: var(--accent); }
-  .plan ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; color: var(--ink-2); flex: 1; }
-  .plan li { padding-left: 22px; position: relative; }
-  .plan li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 9px; height: 5px; border-left: 1.6px solid var(--accent); border-bottom: 1.6px solid var(--accent); transform: rotate(-45deg); }
-  .plan .btn { align-self: flex-start; }
-  .plan.main { background: var(--dark); color: var(--on-dark); border-color: var(--dark); }
-  .plan.main .tag, .plan.main ul { color: var(--on-dark-2); }
-  .plan.main .price { color: var(--mint); }
-  .plan.main li::before { border-color: var(--mint); }
-
-  /* Who */
-  .who { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: center; }
-  .portrait { position: relative; aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: var(--sunk); border: 1px solid var(--line); }
-  .portrait img { width: 100%; height: 100%; object-fit: cover; }
-  .portrait .initials { position: absolute; inset: 0; display: none; place-items: center; font-family: var(--serif); font-size: 64px; color: var(--ink-3); }
-  .portrait.noimg .initials { display: grid; }
-  .who p { color: var(--ink-2); margin-top: 14px; max-width: 40em; }
-  .who .chips .chip { background: var(--sunk); border-color: var(--line); color: var(--ink-2); }
-
-  /* FAQ */
-  .faq { max-width: 780px; }
-  .faq details { border-top: 1px solid var(--line); }
-  .faq details:last-child { border-bottom: 1px solid var(--line); }
-  .faq summary { cursor: pointer; list-style: none; padding: 20px 36px 20px 0; position: relative; font-weight: 500; font-size: 18px; }
-  .faq summary::-webkit-details-marker { display: none; }
-  .faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 10px; height: 10px; border-right: 1.6px solid var(--ink-3); border-bottom: 1.6px solid var(--ink-3); transform: translateY(-70%) rotate(45deg); transition: transform .2s; }
-  .faq details[open] summary::after { transform: translateY(-30%) rotate(-135deg); }
-  .faq details p { color: var(--ink-2); padding: 0 0 22px; max-width: 42em; }
-
-  /* Contact */
-  .contact { background: var(--dark); color: var(--on-dark); border-radius: 16px; padding: 64px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: end; }
-  .contact h2 { font-size: clamp(30px, 4.5vw, 48px); }
-  .contact p { color: var(--on-dark-2); margin-top: 16px; max-width: 32em; }
-  .contact .actions { display: grid; gap: 12px; justify-items: start; }
-  .contact .btn svg { width: 16px; height: 16px; }
-
-  footer { padding: 40px 0 56px; color: var(--ink-3); font-size: 14px; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-
-  @media (max-width: 960px) {
-    nav.links { display: none; }
-    .hero { padding-top: 56px; }
-    .hero-text, .sec-head, .sample, .contact { grid-template-columns: 1fr; }
-    .hero-text { gap: 24px; }
-    .facts .wrap { grid-template-columns: 1fr 1fr; }
-    .facts .wrap > div:nth-child(3) { border-left: 0; padding-left: 0; }
-    .facts .wrap > div:nth-child(n+3) { border-top: 1px solid var(--line); }
-    .pains, .gets, .plans { grid-template-columns: 1fr 1fr; }
-    .flow { grid-template-columns: repeat(3, 1fr); row-gap: 32px; }
-    .node:nth-child(3) .pin::after { display: none; }
-    .sample .phone { max-width: 300px; }
-    .contact { padding: 40px; }
-    section { padding: 72px 0; }
+  /* Tablet: splits stack, text first */
+  @media (max-width: 1023px) {
+    section, .hero { height: auto; }
+    .hero { padding: calc(var(--nav) + 64px) 0 var(--padb); }
+    .left, .right { grid-column: 1 / -1; }
+    .right { margin-top: 48px; }
+    .phone { justify-self: start; width: min(100%, 320px); }
+    .signoff { padding-top: 96px; }
   }
-  @media (max-width: 620px) {
-    .wrap { padding: 0 16px; }
-    .pains, .gets, .plans, .why { grid-template-columns: 1fr; }
-    .flow { grid-template-columns: 1fr; row-gap: 0; }
-    .node { display: grid; grid-template-columns: 24px 1fr; gap: 14px; padding: 0 0 22px; }
-    .node .pin { flex-direction: column; margin: 4px 0 0; height: 100%; }
-    .node .pin::after { width: 1px; height: auto; flex: 1; display: block !important; }
-    .node:last-child .pin::after { display: none !important; }
-    .hooks li { grid-template-columns: 1fr; gap: 2px; }
-    .who { grid-template-columns: 1fr; gap: 24px; }
-    .who .portrait { max-width: 160px; }
-    .office figcaption { display: none; }
-    .contact { padding: 32px 24px; }
-    .top .btn { padding: 9px 14px; }
+  @media (max-width: 767px) {
+    nav.links { display: none; }
+    .top .btn { margin-left: auto; }
+  }
+  @media (max-width: 639px) {
+    :root { --nav: 56px; --gut: 24px; --padt: 96px; --padb: 48px; --col-gap: 12px; }
+    .hero { padding-top: calc(var(--nav) + 48px); }
+    .hero .lede, .closing .lead { font-size: 18px; line-height: 28px; }
+    .hero h1 { font-size: 36px; }
+    h2 { font-size: 30px; }
+    .duties { margin-top: 32px; }
+    .duties li { flex-direction: column; align-items: start; gap: 2px; font-size: 18px; line-height: 26px; }
+    .facts li { font-size: 18px; line-height: 28px; }
+    .phone { justify-self: center; }
+  }
+  @keyframes fade { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) {
+    .enter { animation-name: fade; }
+    .status::before { animation: none; }
+    .btn:active { transform: none; }
+    .arrow:hover::after { transform: none; }
+    html { scroll-behavior: auto; }
   }
 </style>
 </head>
@@ -257,345 +163,97 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#"><i aria-hidden="true"></i>GB.Villena</a>
+    <a class="brand" href="#"><i aria-hidden="true"></i>AI Social Media Team</a>
     <nav class="links" aria-label="Sections">
-      <a href="#how">How it works</a>
-      <a href="#get">What you get</a>
-      <a href="#sample">Sample</a>
-      <a href="#plans">Plans</a>
-      <a href="#faq">FAQ</a>
+      <a href="#work">Services</a>
+      <a href="#hire">About</a>
     </nav>
-    <a class="btn btn-light" href="#contact">Get a free sample</a>
+    <a class="btn btn-sm" href="mailto:bvillena0596@gmail.com?subject=Hiring%20you%20for%20our%20social%20media">Hire me</a>
   </div>
 </header>
 
 <main>
-  <!-- Hero -->
-  <div class="hero">
-    <div class="wrap">
-      <div class="hero-text">
-        <div>
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>AI social media team, run by a human</p>
-          <h1>A whole social media team for your brand. <em>You talk to one person.</em></h1>
-        </div>
-        <div>
-          <p class="lede">Six specialist AI agents research your market, study your competitors, write your scripts, adapt every post for each platform and fact-check it all. I run the team and review every piece, and nothing goes live until you say yes.</p>
-          <div class="actions">
-            <a class="btn btn-light" href="#contact">Get a free sample</a>
-            <a class="btn btn-outline-light" href="#how">See how it works</a>
-          </div>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap grid">
+      <div class="left enter">
+        <h1 id="hero-title">Hire a social media manager <span class="muted">who brings a whole team</span></h1>
+        <p class="lede">I run your social media with seven AI specialists, and I check every post myself before it goes out.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:bvillena0596@gmail.com?subject=Hiring%20you%20for%20our%20social%20media">Hire me</a>
+          <a class="arrow" href="#work">Watch the tour</a>
         </div>
       </div>
-      <figure class="office" aria-label="The AI team at work">
-        <div class="office-stage" id="officeStage">
-          <figcaption><span class="live-dot" aria-hidden="true"></span>The team at work, live demo</figcaption>
+      <figure class="right window enter d2" aria-label="The AI team’s office, recorded from the team dashboard">
+        <div class="window-bar">
+          <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="title">office / run in progress</span>
+          <span class="status">Working</span>
         </div>
+        <video id="officeLoop" src="office-hero.mp4" poster="office-hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
       </figure>
     </div>
-  </div>
-
-  <div class="facts">
-    <div class="wrap">
-      <div><div><strong>6 agents</strong><span>each with one job, working as a pipeline</span></div></div>
-      <div><div><strong>9 platforms</strong><span>plus Google researched for every topic</span></div></div>
-      <div><div><strong>3 video formats</strong><span>TikTok, Reels and Shorts from one script</span></div></div>
-      <div><div><strong>1 rule</strong><span>nothing is published without your approval</span></div></div>
-    </div>
-  </div>
-
-  <!-- Problem -->
-  <section id="problem">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Posting well, every week, is a full-time job</h2>
-        <p>Most businesses don't lack ideas. They lack the hours to research, write, edit, check and post across five or more platforms, week after week.</p>
-      </div>
-      <div class="pains">
-        <div class="pain"><h3>Guessing what to post</h3><p>Content gets made from hunches instead of what's already working in your niche and for your competitors.</p></div>
-        <div class="pain"><h3>One post, ten formats</h3><p>Every platform wants a different length, hashtag style and aspect ratio. Rewriting for each one eats the week.</p></div>
-        <div class="pain"><h3>Risky claims slip through</h3><p>A made-up stat or an off-brand line can cost more trust than a month of posts can earn back.</p></div>
-      </div>
-    </div>
   </section>
 
-  <!-- How it works -->
-  <section id="how">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>How it works</p>
-          <h2>One topic in, a finished content package out</h2>
+  <section id="work" class="alt" aria-labelledby="work-title">
+    <div class="wrap grid">
+      <div class="left">
+        <h2 id="work-title">Every job has its own specialist. <span class="muted">Nothing goes out without your approval.</span></h2>
+        <ul class="duties">
+          <li>Research and competitor analysis<span>researcher, analyst</span></li>
+          <li>Hooks, scripts and captions<span>writer</span></li>
+          <li>Posts adapted for every platform<span>editor</span></li>
+          <li>Short videos and video editing<span>video editor</span></li>
+          <li>Fact-checking before you approve<span>approver</span></li>
+          <li>Scheduling and publishing<span>publisher</span></li>
+        </ul>
+      </div>
+      <figure class="right phone">
+        <div class="phone-frame">
+          <video src="promo.mp4" poster="promo-poster.jpg" controls playsinline preload="metadata" aria-label="47-second tour of the AI social media team"></video>
         </div>
-        <p>You give me a topic or a goal. The team passes it down the line, each agent doing one job well, and hands the result to the next. I watch every step and step in wherever judgment is needed.</p>
-      </div>
-      <div class="flow" aria-label="How a piece of content moves through the team">
-        <div class="node"><div class="pin"><i></i></div><div><span class="n">01</span><h3>Researcher</h3><p>Finds what already performs on YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Pinterest, Reddit, Threads and Google.</p></div></div>
-        <div class="node"><div class="pin"><i></i></div><div><span class="n">02</span><h3>Competitor analyst</h3><p>Studies your rivals' ads and posts: the hooks, offers and calls to action they keep running.</p></div></div>
-        <div class="node"><div class="pin"><i></i></div><div><span class="n">03</span><h3>Content writer</h3><p>Writes scroll-stopping hooks, 15 to 60 second scripts and captions in your voice.</p></div></div>
-        <div class="node"><div class="pin"><i></i></div><div><span class="n">04</span><h3>Editor</h3><p>Adapts the piece for every platform: length limits, hashtags, format and tone.</p></div></div>
-        <div class="node gate"><div class="pin"><i></i></div><div><span class="n">05</span><h3>Approver</h3><p>Checks facts, brand safety and quality. Sends weak drafts back, then waits for your yes.</p></div></div>
-        <div class="node"><div class="pin"><i></i></div><div><span class="n">06</span><h3>Publisher</h3><p>Gets approved posts ready for your channels, or schedules them for you.</p></div></div>
-      </div>
-      <div class="you">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-        <p><b>You stay in control.</b> The pipeline stops at the Approver and waits. You approve, or ask for changes, before a single post goes out. A video editor and a team lead sit alongside the pipeline for videos and quick follow-ups.</p>
-      </div>
+        <figcaption>47-second tour, made by the team</figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- What you get -->
-  <section id="get">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>What you get for every topic</h2>
-        <p>Not just a caption. A full content package you can post as is, hand to your team, or keep editing.</p>
+  <section id="hire" class="closing" aria-labelledby="hire-title">
+    <div class="wrap grid">
+      <div class="left">
+        <h2 id="hire-title">Hire me to run your social media</h2>
+        <p class="lead">I’m Brian Villena, a freelance social media manager for businesses of every kind. Tell me about your business and I’ll reply with how I’d run it.</p>
+        <a class="btn" href="mailto:bvillena0596@gmail.com?subject=Hiring%20you%20for%20our%20social%20media">Hire me</a>
       </div>
-      <div class="gets">
-        <article class="get">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
-          <h3>Research brief</h3>
-          <p>What's working for your topic across the platforms, the questions your audience asks, and sources for every claim.</p>
-        </article>
-        <article class="get">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
-          <h3>Competitor breakdown</h3>
-          <p>The ads and posts your competitors keep running, with their hooks, offers and calls to action pulled apart.</p>
-        </article>
-        <article class="get">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
-          <h3>Hooks and a full script</h3>
-          <p>Five hook options with one recommended, plus a timed script with on-screen text and pacing notes.</p>
-        </article>
-        <article class="get">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
-          <h3>Posts for every platform</h3>
-          <p>The same idea rewritten for TikTok, Instagram, YouTube Shorts, Facebook, LinkedIn, X and more, each within its limits.</p>
-        </article>
-        <article class="get">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4V8z"/></svg></div>
-          <h3>Short videos, ready to post</h3>
-          <p>Vertical videos with voiceover, word-by-word captions and light sound effects, exported for TikTok, Reels and Shorts.</p>
-        </article>
-        <article class="get">
-          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="m2 16 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div>
-          <h3>Editable CapCut project</h3>
-          <p>Every video also comes as a CapCut project with text, voice and cuts on their own layers, so you can change anything.</p>
-        </article>
-      </div>
+      <ul class="right facts">
+        <li><b>11+&nbsp;years</b> in customer service and marketing</li>
+        <li>Managing social media for clients <b>since&nbsp;2021</b></li>
+        <li><b>Seven AI specialists</b> do the research and the volume, I do the judgment</li>
+      </ul>
     </div>
-  </section>
-
-  <!-- Sample -->
-  <section id="sample">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>A real run</p>
-          <h2>"Why you feel rich on payday"</h2>
-        </div>
-        <p>A test topic I ran through the team for a personal finance niche. This is what came out the other end, including what the Approver caught before it reached a human.</p>
-      </div>
-      <div class="sample">
-        <div>
-          <div class="phone">
-            <video src="sample-payday.mp4" controls playsinline preload="metadata" aria-label="Sample Reel: Why you feel rich on payday"></video>
-          </div>
-          <p class="phone-cap">The finished 30-second Reel</p>
-        </div>
-        <div class="pkg">
-          <h3>Hook options the writer delivered</h3>
-          <ul class="hooks">
-            <li class="pick"><span>Recommended</span>"You're not rich on payday. Your bank balance is lying to you."</li>
-            <li><span>Curiosity gap</span>"Something happens in your brain when the deposit hits. It's costing you."</li>
-            <li><span>Direct challenge</span>"Be honest. You felt rich on payday and broke by day twelve."</li>
-          </ul>
-          <div class="catch">
-            <h3>What the Approver caught on the first draft</h3>
-            <ul>
-              <li>Blocked a "3%" statistic it couldn't trace to a source. It was removed.</li>
-              <li>Narrowed a study claim to what the research actually covered: finance-app data from Iceland, 2011 to 2015.</li>
-              <li>Relabelled a tip as "a common rule of thumb" instead of a research finding.</li>
-              <li>Added a "general education, not financial advice" line to the caption.</li>
-            </ul>
-          </div>
-          <p class="also">The full package also held the research brief, the timed script, platform captions and these exports:</p>
-          <div class="chips"><span class="chip">TikTok</span><span class="chip">Instagram Reels</span><span class="chip">YouTube Shorts</span><span class="chip">CapCut project</span><span class="chip">Word report</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Why -->
-  <section id="why">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Why this beats a content tool or a solo freelancer</h2>
-        <p>Tools give you drafts to fix. A freelancer runs out of hours. This gives you both the volume and a person who's accountable for it.</p>
-      </div>
-      <div class="why">
-        <div><h3>A human in charge</h3><p>The AI does the volume. I do the judgment: reviewing, editing and talking with you. You never deal with a bot.</p></div>
-        <div><h3>Fact-checked before it ships</h3><p>Stats that can't be traced to a source get flagged and rewritten, so your brand doesn't repeat something false.</p></div>
-        <div><h3>On brand from the first draft</h3><p>Your colors, fonts, logo and rules are saved as a brand kit, so every card and video matches your look.</p></div>
-        <div><h3>Built on what already works</h3><p>Every topic starts from research on what performs in your niche, not from a blank page.</p></div>
-        <div><h3>Yours to keep and edit</h3><p>You get the files: scripts, captions, videos and editable CapCut projects. No lock-in.</p></div>
-        <div><h3>Run by a marketer, not just a prompt</h3><p>Behind the team is 11+ years in customer service and marketing, and hands-on social media work since 2021.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Plans -->
-  <section id="plans">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Ways to work together</h2>
-        <p>Start small and see the output on your own brand. Pricing depends on how many topics and videos you need, so I'll quote it after a short call.</p>
-      </div>
-      <div class="plans">
-        <article class="plan">
-          <span class="tag">Try it first</span>
-          <h3>Free sample</h3>
-          <p class="price">Free</p>
-          <ul>
-            <li>One topic for your brand</li>
-            <li>Full content package</li>
-            <li>One short video</li>
-            <li>A call to walk you through it</li>
-          </ul>
-          <a class="btn btn-ghost" href="#contact">Request a sample</a>
-        </article>
-        <article class="plan main">
-          <span class="tag">Most clients</span>
-          <h3>Monthly content team</h3>
-          <p class="price">Monthly retainer</p>
-          <ul>
-            <li>A set number of topics each month</li>
-            <li>Research, competitor breakdowns and scripts</li>
-            <li>Posts adapted for every platform you use</li>
-            <li>Short videos plus editable CapCut projects</li>
-            <li>Your brand kit set up once</li>
-            <li>Approval before anything goes out</li>
-          </ul>
-          <a class="btn btn-light" href="#contact">Book a call</a>
-        </article>
-        <article class="plan">
-          <span class="tag">For your own footage</span>
-          <h3>Video add-on</h3>
-          <p class="price">Per video or monthly</p>
-          <ul>
-            <li>Edits of your talking-head clips</li>
-            <li>Captions, cuts and light effects</li>
-            <li>Exports for TikTok, Reels and Shorts</li>
-            <li>Editable CapCut project</li>
-          </ul>
-          <a class="btn btn-ghost" href="#contact">Ask about it</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Who -->
-  <section id="who">
-    <div class="wrap who">
-      <div class="portrait" id="portrait">
-        <!-- Put your photo next to this file as profile.jpg -->
-        <img src="profile.jpg" alt="Gil Brian Villena" onerror="this.remove();document.getElementById('portrait').classList.add('noimg')">
-        <div class="initials" aria-hidden="true">GB</div>
-      </div>
-      <div>
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Who runs the team</p>
-        <h2>Hi, I'm Gil Brian</h2>
-        <p>I've worked as a freelance social media manager since 2021, for coaches, clinics and online businesses: daily content calendars, AI ad creative, video editing and the CRMs behind it all. I built this AI team to give clients more research, more content and more checking than one person could do alone, while keeping a real marketer accountable for every post.</p>
-        <div class="chips"><span class="chip">Claude</span><span class="chip">Higgsfield</span><span class="chip">CapCut</span><span class="chip">Premiere Pro</span><span class="chip">Canva</span><span class="chip">SocialBee</span><span class="chip">GoHighLevel</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" style="padding-top:0">
-    <div class="wrap">
-      <h2 style="margin-bottom:32px">Questions clients ask</h2>
-      <div class="faq">
-        <details>
-          <summary>Is it all written by AI?</summary>
-          <p>The agents do the research, first drafts and video builds. I direct each run, review and edit the output, and talk with you. Nothing reaches you that I haven't checked.</p>
-        </details>
-        <details>
-          <summary>Will anything be posted without my OK?</summary>
-          <p>No. The pipeline stops at the Approver and waits for your decision. You approve it or ask for changes. That rule is built into the system, not just a promise.</p>
-        </details>
-        <details>
-          <summary>Which platforms do you cover?</summary>
-          <p>Research covers YouTube, TikTok, Instagram, Facebook, X, LinkedIn, Pinterest, Reddit, Threads and Google. Posts and videos are adapted for whichever of these you use.</p>
-        </details>
-        <details>
-          <summary>Will it sound like my brand?</summary>
-          <p>Yes. On the first call we set up your brand kit: voice, colors, fonts, logo and any words or claims to avoid. Every run uses it.</p>
-        </details>
-        <details>
-          <summary>Do I own the content?</summary>
-          <p>Yes. You get the scripts, captions, finished videos and editable CapCut projects to keep and reuse.</p>
-        </details>
-        <details>
-          <summary>What do you need from me?</summary>
-          <p>A short call about your business, access to your brand assets, and a few minutes to approve each package. Topics can come from you or from the research.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" style="padding-top:0">
-    <div class="wrap">
-      <div class="contact">
-        <div>
-          <h2>See what the team makes for your brand</h2>
-          <p>Send me your business name and one topic you'd like covered. I'll run it through the team and send you the content package and a short video, free.</p>
-        </div>
-        <div class="actions">
-          <a class="btn btn-light" href="mailto:bvillena0596@gmail.com?subject=Free%20sample%20for%20my%20brand">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            Get a free sample
-          </a>
-          <!-- Replace with your Calendly link, or delete this button -->
-          <a class="btn btn-outline-light" href="https://calendly.com/" target="_blank" rel="noopener">Book a 20-minute call</a>
-        </div>
-      </div>
+    <p class="wrap signoff" aria-hidden="true">AI Social Media Team</p>
+    <div class="wrap legal">
+      <span>© 2026 Brian Villena</span>
+      <span>Social media manager</span>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Gil Brian Villena</span>
-    <span>AI social media team, run by a human</span>
-  </div>
-</footer>
-
 <script>
-  // Demo loop for the pixel office: walks one piece of content through the six stages, waits for approval, then repeats.
   (function () {
-    const ORDER = ['researcher', 'analyst', 'writer', 'editor', 'approver', 'publisher'];
-    const state = { lead: 'idle' }; ORDER.forEach(k => state[k] = 'idle');
-    let runStatus = 'idle';
-    const steps = [[6000, () => { ORDER.forEach(k => state[k] = 'idle'); state.lead = 'idle'; runStatus = 'idle'; window.__videoState = 'idle'; }]];
-    ORDER.forEach((k, i) => {
-      if (k === 'approver') {
-        steps.push([5000, () => { if (i) state[ORDER[i - 1]] = 'done'; state.approver = 'working'; }]);
-        steps.push([5000, () => { state.approver = 'waiting'; }]);
-      } else {
-        steps.push([7000, () => { if (i) state[ORDER[i - 1]] = 'done'; state[k] = 'working'; state.lead = 'working'; if (k === 'writer') window.__videoState = 'working'; }]);
-      }
-    });
-    steps.push([8000, () => { state.publisher = 'done'; state.lead = 'done'; runStatus = 'complete'; window.__videoState = 'done'; }]);
-    let i = 0;
-    (function next() { const [ms, fn] = steps[i]; fn(); i = (i + 1) % steps.length; setTimeout(next, ms); })();
-    window.Office = {
-      snapshot: () => ({ state, runStatus, gateOpen: state.approver === 'done', folders: [], inbox: [], P: {}, ORDER }),
-      suspend2D() {},
-      openTeammate() {},
-    };
+    var v = document.getElementById('officeLoop');
+    if (!v) return;
+    var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    var visible = true;
+    function apply() {
+      if (mq.matches || !visible) { v.pause(); }
+      else { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    }
+    apply();
+    if (mq.addEventListener) mq.addEventListener('change', apply);
+    // Pause the loop while it is scrolled out of view
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; apply(); }).observe(v);
+    }
   })();
 </script>
-<script src="office.js"></script>
 </body>
 </html>
